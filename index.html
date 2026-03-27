@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Solar Energy Company</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Syne:wght@600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="navbar" id="navbar">
+      <div class="container nav-inner">
+        <a class="brand" href="#hero" id="brandName">Solar Company</a>
+        <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+          <span></span><span></span><span></span>
+        </button>
+        <nav class="nav-menu" id="navMenu">
+          <a href="#hero">Home</a>
+          <a href="#services">Services</a>
+          <a href="#why">Why Us</a>
+          <a href="#portfolio">Portfolio</a>
+          <a href="#contact">Contact</a>
+        </nav>
+        <div class="nav-actions">
+          <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">🌙</button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero section-dark" id="hero">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+          <div class="hero-text">
+            <p class="eyebrow reveal" data-delay="100">Clean energy for every roof</p>
+            <h1 class="hero-title reveal" data-delay="200" id="heroHeading">Power Your Future with Solar Energy</h1>
+            <p class="hero-copy reveal" data-delay="300" id="heroSubheading">Switch to smarter, sustainable solar solutions that save money and preserve the planet.</p>
+            <div class="hero-actions reveal" data-delay="400">
+              <a href="#contact" class="btn btn-primary" id="heroCta">Get a Free Consultation</a>
+              <a href="#portfolio" class="btn btn-outline">View Our Work</a>
+            </div>
+            <div class="trust-badges reveal" data-delay="450">
+              <span class="trust-badge">✓ 500+ Installations</span>
+              <span class="trust-badge">✓ MNRE Approved</span>
+              <span class="trust-badge">✓ 25 Year Warranty</span>
+            </div>
+          </div>
+          <div class="hero-illustration reveal" data-delay="500">
+            <div class="solar-panel-visual">
+              <div class="sun-ring sun-ring-1"></div>
+              <div class="sun-ring sun-ring-2"></div>
+              <div class="panel-face">
+                <div class="panel-cell"></div>
+                <div class="panel-cell"></div>
+                <div class="panel-cell"></div>
+                <div class="panel-cell"></div>
+                <div class="panel-cell"></div>
+                <div class="panel-cell"></div>
+                <div class="panel-cell"></div>
+                <div class="panel-cell"></div>
+                <div class="panel-cell"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section services" id="services">
+        <div class="container">
+          <div class="section-header reveal" data-delay="100">
+            <span class="section-tag">Our Services</span>
+            <h2>Premium Solar Solutions</h2>
+            <p>Designed to help homes and businesses reduce energy bills and carbon footprint.</p>
+          </div>
+          <div class="cards-grid" id="servicesGrid"></div>
+        </div>
+      </section>
+
+      <section class="section why" id="why">
+        <div class="container why-grid">
+          <div class="why-copy reveal" data-delay="100">
+            <span class="section-tag">Why Choose Us</span>
+            <h2>Trusted solar experts with transparent service</h2>
+            <p>We combine professional engineering, quality materials, and seamless installation for every project.</p>
+          </div>
+          <div class="feature-list" id="featureList"></div>
+        </div>
+      </section>
+
+      <section class="section portfolio" id="portfolio">
+        <div class="container">
+          <div class="section-header reveal" data-delay="100">
+            <span class="section-tag">Portfolio</span>
+            <h2>Recent projects</h2>
+            <p>Explore our latest residential and commercial solar installations.</p>
+          </div>
+          <div class="gallery-grid" id="portfolioGrid"></div>
+        </div>
+      </section>
+
+      <section class="section testimonials" id="testimonials">
+        <div class="container">
+          <div class="section-header reveal" data-delay="100">
+            <span class="section-tag">Testimonials</span>
+            <h2>What our customers say</h2>
+          </div>
+          <div class="testimonial-frame reveal" data-delay="200">
+            <button class="slider-btn" id="prevTestimonial" aria-label="Previous testimonial">‹</button>
+            <div class="testimonial-slider" id="testimonialSlider"></div>
+            <button class="slider-btn" id="nextTestimonial" aria-label="Next testimonial">›</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="section contact" id="contact">
+        <div class="container contact-grid">
+          <div class="contact-details reveal" data-delay="100">
+            <span class="section-tag">Contact</span>
+            <h2>Ready to start your solar project?</h2>
+            <p>Reach out today and schedule your free consultation with our green energy team.</p>
+            <div class="contact-card">
+              <div>
+                <span class="contact-label">Name</span>
+                <p id="contactName">Chetan Arvind Patil</p>
+              </div>
+              <div>
+                <span class="contact-label">Email</span>
+                <a href="mailto:pchetan908@gmail.com" id="contactEmail">pchetan908@gmail.com</a>
+              </div>
+              <div>
+                <span class="contact-label">Phone</span>
+                <a href="tel:9922288760" id="contactPhone">9922288760</a>
+              </div>
+            </div>
+          </div>
+          <form class="contact-form reveal" data-delay="200" id="contactForm">
+            <label>
+              <span>Name</span>
+              <input type="text" placeholder="Your name" id="formName" required />
+            </label>
+            <label>
+              <span>Email</span>
+              <input type="email" placeholder="Your email" id="formEmail" required />
+            </label>
+            <label>
+              <span>Phone</span>
+              <input type="tel" placeholder="Your phone number" id="formPhone" required />
+            </label>
+            <label>
+              <span>Message</span>
+              <textarea rows="5" placeholder="How can we help?" id="formMessage" required></textarea>
+            </label>
+            <button type="submit" class="btn btn-secondary">Send Message</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-grid">
+        <div>
+          <a class="brand" href="#hero" id="footerBrand">Solar Company</a>
+          <p>Building sustainable energy systems with confidence and care.</p>
+        </div>
+        <div class="footer-links" id="footerLinks"></div>
+        <div class="footer-social" id="footerSocial"></div>
+      </div>
+      <div class="footer-copy">
+        <p>© <span id="footerYear"></span> <span id="footerBusiness">Solar Company</span>. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <div class="floating-contact reveal" data-delay="100">
+      <a href="mailto:pchetan908@gmail.com">Contact Us</a>
+    </div>
+
+    <div class="lightbox" id="lightbox" aria-hidden="true">
+      <button class="lightbox-close" id="lightboxClose" aria-label="Close gallery">×</button>
+      <img src="" alt="" id="lightboxImage" />
+      <p id="lightboxCaption"></p>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>

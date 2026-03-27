@@ -1,0 +1,7 @@
+<svg width="1280" height="900" viewBox="0 0 1280 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1280" height="900" fill="#061620" />
+  <polygon points="140,760 384,460 596,600 820,380 1040,620 1120,520 1360,780" fill="#1A4B72" opacity="0.95" />
+  <path d="M140 760L360 520L560 680L780 460L980 680L1120 540" stroke="#7EE36C" stroke-width="24" stroke-linecap="round" />
+  <path d="M380 500L560 620" stroke="#FFDD57" stroke-width="18" />
+  <path d="M760 420L920 560" stroke="#FFDD57" stroke-width="18" />
+</svg>
